@@ -1,0 +1,93 @@
+/* TODO: Make this responsive! */
+
+
+body {
+    background-color: rgb(245, 213, 197);
+}
+
+h1 {
+   
+
+    padding: 8px 4px;
+    font-family: Baskerville Old Face, serif;
+    font-size: 2.0em;
+    line-height: 1.5em;
+
+
+    color:beige;
+    background: rgb(208, 101, 101);
+    border-top: 2px solid rgb(160, 121, 121);
+    border-bottom: 2px solid rgb(160, 121, 121);
+
+}
+
+img {
+
+      display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    width:20%;
+
+}
+
+p {
+    margin: 30px;
+    display:grid;
+}
+
+footer {
+    text-align: center;
+     font-weight: bold;
+
+}
+
+/* Tablet  */
+@media screen and (max-width: 480px) {
+    img {
+        width: 100%;
+    }
+
+    .size2,
+    .size3 {
+        display: none;
+    }
+
+
+    h1 {
+        border-style: solid;
+        border-color:rgb(208, 101, 101);
+        background: rgb(255, 244, 244);
+
+    }
+
+    p {
+        margin: 3px;
+    }
+
+}
+/*  Mobile  */
+
+@media screen and (min-width: 480px) and (max-width:960px) {
+    header {
+        display: flex;
+        justify-content: center;
+    }
+
+    section div {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+
+    }
+
+    img.panel {
+        width: 100%;
+    }
+
+    h1 {
+        background-color: beige ;
+        color:rgb(208, 101, 101);
+    }
+
+    p {
+        margin: 45px;
+    }
+}
